@@ -1,0 +1,8 @@
+GeeksforGeeks. (2023). *Minimax Algorithm in Game Theory | Set 1 (Introduction)*.
+    Retrieved from https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/
+    → Reference for basic Minimax implementation logic.
+
+ChessProgramming Wiki (2024). *Evaluation Function and Move Ordering*.
+    Retrieved from https://www.chessprogramming.org/
+    → Guidance on piece values, mobility heuristics, and board evaluation metrics.
+
